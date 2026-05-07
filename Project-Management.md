@@ -85,13 +85,13 @@ Per the Capstone Project Guide, individual grades are weighted by completed Stor
 
 The summary table is maintained at the bottom of the [main README](../blob/main/README.md) and reflects only Issues moved to **Done**.
 
-| Team Member | Total Story Points | Contribution % |
+| Team Member | Total Story Points Completed | Contribution % |
 |---|---|---|
-| Carolina Flores | _TBD_ | _TBD_ |
-| Moses Chavez | _TBD_ | _TBD_ |
-| Andres Varela | _TBD_ | _TBD_ |
-| Ethan Garcia | _TBD_ | _TBD_ |
-| **Team Total** | **_TBD_** | **100.0%** |
+| Moses Chavez | 35 | **37.6%** |
+| Andres Varela | 23 | **24.7%** |
+| Ethan Garcia | 24 | **25.8%** |
+| Carolina Flores | 11 | **11.8%** |
+| **Team Total** | 93 | **100.0%** |
 
 ---
 
